@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Output files
+summary.md
+
